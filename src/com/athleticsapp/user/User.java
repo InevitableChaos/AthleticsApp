@@ -1,30 +1,60 @@
 package com.athleticsapp.user;
 
-import java.time.LocalDateTime;
 import java.util.UUID;
 
 public class User {
-    String email;
-    String name;
-    String surname;
-    //LocalDateTime createdAt; //This is not the right type, fix it.
-    //LocalDateTime updatedAt; //This is not the right type, fix it.
-    //boolean deleted = false;
-    String athleteNumber;
-    UUID id;
-
-    //TODO Implement an enum for user types.
+    private String name;
+    private String lastName;
+    private String email;
+    private boolean verified;
+    final private UUID id;
 
 
-    User(String name, String surname, String email, String athleteNumber) {
+    public User(String name, String lastName, String email) {
         this.name = name;
-        this.surname = surname;
+        this.lastName = lastName;
         this.email = email;
-        this.athleteNumber = athleteNumber;
         id = UUID.randomUUID();
     }
 
+    User() {
+        id = UUID.randomUUID();
+    }
 
+    //No setter because the id will be created on Instance creation.
+    public UUID getId() {
+        return id;
+    }
 
+    public String getName() {
+        return name;
+    }
 
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getLastName() {
+        return lastName;
+    }
+
+    public void setLastName(String lastName) {
+        this.lastName = lastName;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public boolean isVerified() {
+        return verified;
+    }
+
+    public void setVerified(boolean verified) {
+        this.verified = verified;
+    }
 }
