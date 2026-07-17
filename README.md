@@ -1,4 +1,4 @@
-<H1> Athletics App (Still thinking of a decent name). </H1>
+<H1> PhotoFinish. </H1>
 
 This is a web-based Athletics tournament builder and management website.
 The idea is to allow for people to create a tournament, create events for track and field events.
